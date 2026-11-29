@@ -15,3 +15,55 @@
 *	Explore online hash-cracking platforms.<br>
 *	Explore Networkwalks password recovery tools.<br>
 ### Tools Used:
+<table>
+      <tr>
+        <th>Tools</th>
+        <th>Usage</th>
+      </tr>
+      <tr>
+        <td>John the Ripper GUI (JTR GUI)</td>
+        <td>Password recovery and hash analysis</td>
+      </tr>
+      <tr>
+        <td>OnlineHashCrack</td>
+        <td>Online hash analysis and recovery</td>
+      </tr>
+        <tr>
+        <td>NetworkWalks Hash-Calculator</td>
+        <td>Hash calculation</td>
+      </tr>
+        <tr>
+        <td>NetworkWalks Password</td>
+        <td>Cracker	Password recovery</td>
+      </tr>
+  </table>
+  
+### Test Documents:
+The following documents were used for the test:
+*	lock.pdf
+*	lock1.pdf
+*	lock2.pdf
+  
+### Methodology
+### 1. PDF Validation
+Validating PDF documents.
+### 2. Hash Extraction
+i. Open an OnlineHashCrack website & upload the PDF file to find its hash
+ii. Copy the hash generated and save it in Notepad. 
+John the Ripper GUI and OnlineHashCrack were used during the hash extraction and analysis process.
+3. Hash Calculation and Analysis
+NetworkWalks Hash-Calculator was used to perform hash calculations and examine cryptographic hash values.
+This provided practical exposure to hash generation and the role of cryptographic functions in information security.
+4. Password Recovery
+The password-recovery stage involved using:
+•	John the Ripper GUI
+•	OnlineHashCrack
+•	NetworkWalks Password Cracker
+These tools were explored to understand different approaches to password recovery.
+5. Password Verification
+After the recovery process, the recovered password was used to verify access to the protected PDF document.
+The practical successfully recovered the password of the tested document.
+
+  
+
+  
