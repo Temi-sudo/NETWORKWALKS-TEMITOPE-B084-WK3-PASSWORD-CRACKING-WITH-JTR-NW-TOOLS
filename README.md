@@ -48,21 +48,19 @@ The following documents were used for the test:
 ### 1. PDF Validation
 Validating PDF documents.
 ### 2. Hash Extraction
-i. Open an OnlineHashCrack website & upload the PDF file to find its hash
-ii. Copy the hash generated and save it in Notepad. 
-John the Ripper GUI and OnlineHashCrack were used during the hash extraction and analysis process.
-3. Hash Calculation and Analysis
-NetworkWalks Hash-Calculator was used to perform hash calculations and examine cryptographic hash values.
-This provided practical exposure to hash generation and the role of cryptographic functions in information security.
-4. Password Recovery
-The password-recovery stage involved using:
-•	John the Ripper GUI
-•	OnlineHashCrack
-•	NetworkWalks Password Cracker
-These tools were explored to understand different approaches to password recovery.
-5. Password Verification
-After the recovery process, the recovered password was used to verify access to the protected PDF document.
-The practical successfully recovered the password of the tested document.
+    1. Open an OnlineHashCrack website & upload the PDF file to find its hash.<br>
+    2. Copy the hash generated and save it in Notepad.<br>
+### 3. Hash Calculation and Analysis
+We employed two different tools for the calculation anad analysis
+    1. Using John the Ripper GUI tool to extract the clear password from the hash.
+    2. Using NetworkWalks Tools
+### Hash Calculation and Extraction with NetworkWalks Tools.  
+    1. Uploaded a locked password on <b>NetworkWalks Hash Calculator</b> to generate MD5, SHA-1, SHA-256, SHA-384, SHA-512, or extract a crackable hash from a password-protected PDF.
+    2. Extract the $PDF$ Hash and paste on <b>NetworkWalks Password Cracker</b> to expose the password from Hash.
+### 4. Verify Password   
+    After the extracting, the extracted password was used to verify access to the protected PDF document. 
+    Verification was successful and the locked pdf was opened.
+
 
   
 
