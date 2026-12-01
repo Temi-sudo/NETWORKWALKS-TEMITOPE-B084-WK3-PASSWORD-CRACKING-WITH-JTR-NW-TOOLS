@@ -48,15 +48,18 @@ The following documents were used for the test:
 ### 1. PDF Validation
 Validating PDF documents.
 ### 2. Hash Extraction
-    1. Open an OnlineHashCrack website & upload the PDF file to find its hash.<br>
-    2. Copy the hash generated and save it in Notepad.<br>
+    1. Open an OnlineHashCrack website & upload the PDF file to find its hash.
+    2. Copy the hash generated and save it in Notepad.
 ### 3. Hash Calculation and Analysis
-We employed two different tools for the calculation anad analysis
-    1. Using John the Ripper GUI tool to extract the clear password from the hash.
-    2. Using NetworkWalks Tools
+<p>We employed two different tools for the calculation anad analysis</p>
+<ol type="1">
+    <li> Using John the Ripper GUI tool to extract the clear password from the hash.</li>
+    <li>Using NetworkWalks Tools</li>
+</ol> 
+
 ### Hash Calculation and Extraction with NetworkWalks Tools.  
-    1. Uploaded a locked password on <b>NetworkWalks Hash Calculator</b> to generate MD5, SHA-1, SHA-256, SHA-384, SHA-512, or extract a crackable hash from a password-protected PDF.
-    2. Extract the $PDF$ Hash and paste on <b>NetworkWalks Password Cracker</b> to expose the password from Hash.
+    1. Uploaded a locked password on NetworkWalks Hash Calculator to generate MD5, SHA-1, SHA-256, SHA-384, SHA-512, or extract a crackable hash from a password-protected PDF.
+    2. Extract the $PDF$ Hash and paste on NetworkWalks Password Cracker to expose the password from Hash.
 ### 4. Verify Password   
     After the extracting, the extracted password was used to verify access to the protected PDF document. 
     Verification was successful and the locked pdf was opened.
